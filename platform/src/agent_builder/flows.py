@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from typing import Any, Protocol
+from typing import Any, Optional, Protocol
 
 from .agent import Agent, AgentResult
 from .observability import Trace
@@ -17,7 +17,7 @@ from .observability import Trace
 class Node(Protocol):
     name: str
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult: ...
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult: ...
 
 
 def _tokens(text: str) -> set[str]:
@@ -34,7 +34,7 @@ class Route:
 class RouterFlow:
     """Detects intent and routes to the best-matching child agent/flow."""
 
-    def __init__(self, name: str, routes: list[Route], llm: Any = None, router_agent: Agent | None = None) -> None:
+    def __init__(self, name: str, routes: list[Route], llm: Any = None, router_agent: Optional[Agent] = None) -> None:
         self.name = name
         self.routes = routes
         self.llm = llm
@@ -52,7 +52,7 @@ class RouterFlow:
         score += len(_tokens(route.intent) & ut)
         return score
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult:
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult:
         ranked = sorted(self.routes, key=lambda r: self._score(r, user_input), reverse=True)
         chosen = ranked[0] if ranked else None
         if chosen is None:
@@ -73,7 +73,7 @@ class ParallelFlow:
         self.name = name
         self.children = children
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult:
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult:
         trace.add("parallel", f"Parallel: {self.name}", children=[c.name for c in self.children])
         parts: list[str] = []
         calls: list[dict[str, Any]] = []
@@ -93,7 +93,7 @@ class LoopFlow:
         self.child = child
         self.max_iters = max_iters
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult:
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult:
         result = AgentResult(self.name, "")
         for i in range(self.max_iters):
             trace.add("loop", f"Loop {self.name} iter {i + 1}/{self.max_iters}")
@@ -104,13 +104,13 @@ class LoopFlow:
 class ConditionalFlow:
     """Runs `then` when any keyword matches the input, else `otherwise`."""
 
-    def __init__(self, name: str, keywords: list[str], then: Node, otherwise: Node | None = None) -> None:
+    def __init__(self, name: str, keywords: list[str], then: Node, otherwise: Optional[Node] = None) -> None:
         self.name = name
         self.keywords = [k.lower() for k in keywords]
         self.then = then
         self.otherwise = otherwise
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult:
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult:
         hit = any(k in user_input.lower() for k in self.keywords)
         branch = self.then if hit or self.otherwise is None else self.otherwise
         trace.add("conditional", f"Conditional {self.name} → {branch.name}", matched=hit)

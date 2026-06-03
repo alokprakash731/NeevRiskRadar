@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import importlib
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, Optional
 
 from .agent import Agent, AgentResult
 from .config import PlatformConfig, load_app_config
@@ -90,7 +90,7 @@ class Application:
         return RunOutput(result.content, trace.to_list(), path, self.llm.info())
 
 
-def build_application(config_path: str | None = None) -> Application:
+def build_application(config_path: Optional[str] = None) -> Application:
     cfg = load_app_config()
     if config_path:
         cfg.settings.config_path = config_path

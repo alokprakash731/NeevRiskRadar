@@ -10,7 +10,7 @@ from __future__ import annotations
 import math
 import re
 from dataclasses import dataclass
-from typing import Any
+from typing import Any, Optional
 
 _STOP = set(
     "a an the of to in on for and or is are be as at by with from this that shall "
@@ -35,7 +35,7 @@ class KnowledgeService:
         self._docs: list[dict[str, Any]] = []
         self._tf: list[dict[str, float]] = []
         self._idf: dict[str, float] = {}
-        self._vectors: list[list[float]] | None = None  # neev backend
+        self._vectors: Optional[list[list[float]]] = None  # neev backend
 
     # ---- indexing -------------------------------------------------------
     def index(self, docs: list[dict[str, Any]], text_key: str = "_text") -> None:

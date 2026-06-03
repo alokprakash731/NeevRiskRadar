@@ -10,7 +10,7 @@ import json
 import re
 import uuid
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Optional
 
 import httpx
 
@@ -26,7 +26,7 @@ class ToolCall:
 
 @dataclass
 class ChatResult:
-    content: str | None = None
+    content: Optional[str] = None
     tool_calls: list[ToolCall] = field(default_factory=list)
     model: str = ""
     provider: str = "mock"
@@ -68,7 +68,7 @@ class LLMClient:
     def chat(
         self,
         messages: list[dict[str, Any]],
-        tools: list[dict[str, Any]] | None = None,
+        tools: Optional[list[dict[str, Any]]] = None,
         temperature: float = 0.2,
         max_tokens: int = 900,
     ) -> ChatResult:
@@ -79,7 +79,7 @@ class LLMClient:
                 return self._chat_mock(messages, tools)
         return self._chat_mock(messages, tools)
 
-    def embeddings(self, texts: list[str]) -> list[list[float]] | None:
+    def embeddings(self, texts: list[str]) -> Optional[list[list[float]]]:
         if not self.s.embeddings_live:
             return None
         key = self.s.embedding_api_key or self.s.litellm_api_key
@@ -97,7 +97,7 @@ class LLMClient:
             return None
 
     # ---- live -----------------------------------------------------------
-    def _headers(self, key: str | None = None) -> dict[str, str]:
+    def _headers(self, key: Optional[str] = None) -> dict[str, str]:
         # Neev Unified API headers: Bearer auth + session/usecase tracking
         return {
             "Authorization": f"Bearer {key or self.s.litellm_api_key}",
@@ -109,7 +109,7 @@ class LLMClient:
     def _chat_live(
         self,
         messages: list[dict[str, Any]],
-        tools: list[dict[str, Any]] | None,
+        tools: Optional[list[dict[str, Any]]],
         temperature: float,
         max_tokens: int,
     ) -> ChatResult:
@@ -137,7 +137,7 @@ class LLMClient:
         return ChatResult(content=msg.get("content"), tool_calls=calls, model=self.s.model, provider="litellm")
 
     # ---- mock -----------------------------------------------------------
-    def _chat_mock(self, messages: list[dict[str, Any]], tools: list[dict[str, Any]] | None) -> ChatResult:
+    def _chat_mock(self, messages: list[dict[str, Any]], tools: Optional[list[dict[str, Any]]]) -> ChatResult:
         last = messages[-1] if messages else {"role": "user", "content": ""}
         system = next((m["content"] for m in messages if m.get("role") == "system"), "")
 
@@ -162,7 +162,7 @@ class LLMClient:
     def _tokens(text: str) -> set[str]:
         return set(re.findall(r"[a-z0-9]+", text.lower()))
 
-    def _pick_tool(self, user_text: str, system: str, tools: list[dict[str, Any]]) -> dict[str, Any] | None:
+    def _pick_tool(self, user_text: str, system: str, tools: list[dict[str, Any]]) -> Optional[dict[str, Any]]:
         ut = self._tokens(user_text) | self._tokens(system)
         best, best_score = None, -1.0
         for idx, t in enumerate(tools):

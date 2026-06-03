@@ -1,0 +1,6 @@
+# OPTIONAL — only for running the MCP server (mcp_server.py).
+# The MCP Python SDK requires Python >=3.10, so this is NOT installed on the
+# Python 3.9 bank laptop. The core demo (FastAPI UI + agents) does not need it;
+# tools are served in-process via the Agent Builder registry.
+-r requirements.txt
+mcp==1.9.4

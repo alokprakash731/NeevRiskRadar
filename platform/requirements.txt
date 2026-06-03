@@ -1,9 +1,14 @@
-fastapi==0.136.3
-uvicorn[standard]==0.48.0
-PyYAML==6.0.3
+# Core platform — runs on Python 3.9.7+ (bank-laptop compatible).
+# All pins below ship cp39 wheels; no Rust/compiler toolchain needed.
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+PyYAML==6.0.2
 httpx==0.28.1
-python-dotenv==1.2.2
+python-dotenv==1.0.1
 Jinja2==3.1.6
-python-multipart==0.0.30
-mcp==1.27.2
-pydantic==2.13.4
+python-multipart==0.0.20
+pydantic==2.11.10
+
+# NOTE: the optional MCP server (mcp_server.py) needs Python >=3.10 and is
+# NOT required for the demo. Install it separately on a 3.10+ box if needed:
+#   pip install -r requirements-mcp.txt

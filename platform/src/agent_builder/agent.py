@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, Optional
 
 from .config import AgentConfig
 from .guardrails import redact_output
@@ -32,7 +32,7 @@ class Agent:
     def name(self) -> str:
         return self.cfg.name
 
-    def run(self, user_input: str, trace: Trace, history: list[dict[str, Any]] | None = None) -> AgentResult:
+    def run(self, user_input: str, trace: Trace, history: Optional[list[dict[str, Any]]] = None) -> AgentResult:
         trace.add("agent_start", f"Agent: {self.cfg.name}", intent=self.cfg.intent)
         messages: list[dict[str, Any]] = [{"role": "system", "content": self.cfg.prompt or self.cfg.description}]
         messages.extend(history or [])

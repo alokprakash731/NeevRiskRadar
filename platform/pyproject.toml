@@ -2,20 +2,24 @@
 name = "neev-risk-radar"
 version = "0.1.0"
 description = "RBI & Audit Risk Radar — an always-on compliance sentinel built on the Neev agentic platform pattern."
-requires-python = ">=3.11"
+requires-python = ">=3.9"
 dependencies = [
-    "fastapi>=0.136",
-    "uvicorn[standard]>=0.48",
+    "fastapi>=0.110,<1.0",
+    "uvicorn[standard]>=0.30",
     "PyYAML>=6.0",
-    "httpx>=0.28",
-    "python-dotenv>=1.2",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
     "Jinja2>=3.1",
-    "python-multipart>=0.0.30",
-    "mcp>=1.27",
+    "python-multipart>=0.0.18",
+    "pydantic>=2.7,<3.0",
 ]
 
+[project.optional-dependencies]
+# MCP server is optional and requires Python >=3.10.
+mcp = ["mcp>=1.9"]
+
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]

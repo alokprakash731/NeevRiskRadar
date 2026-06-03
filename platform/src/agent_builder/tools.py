@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import inspect
 from dataclasses import dataclass
-from typing import Any, Callable, get_type_hints
+from typing import Any, Callable, Optional, get_type_hints
 
 _JSON_TYPES = {
     str: "string",
@@ -49,18 +49,18 @@ class ToolRegistry:
         self._tools[name] = spec
         return spec
 
-    def get(self, name: str) -> ToolSpec | None:
+    def get(self, name: str) -> Optional[ToolSpec]:
         return self._tools.get(name)
 
     def names(self) -> list[str]:
         return list(self._tools)
 
-    def specs(self, names: list[str] | None = None) -> list[ToolSpec]:
+    def specs(self, names: Optional[list[str]] = None) -> list[ToolSpec]:
         if names is None:
             return list(self._tools.values())
         return [self._tools[n] for n in names if n in self._tools]
 
-    def schemas(self, names: list[str] | None = None) -> list[dict[str, Any]]:
+    def schemas(self, names: Optional[list[str]] = None) -> list[dict[str, Any]]:
         return [s.openai_schema() for s in self.specs(names)]
 
     def call(self, name: str, arguments: dict[str, Any]) -> Any:

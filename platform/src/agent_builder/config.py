@@ -4,7 +4,7 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import yaml
 from dotenv import load_dotenv
@@ -14,7 +14,7 @@ load_dotenv()
 PLATFORM_ROOT = Path(__file__).resolve().parents[2]
 
 
-def _truthy(v: str | None, default: bool = False) -> bool:
+def _truthy(v: Optional[str], default: bool = False) -> bool:
     if v is None:
         return default
     return v.strip().lower() in {"1", "true", "yes", "on"}
@@ -104,7 +104,7 @@ def _resolve(base: Path, rel: str) -> Path:
     return p if p.is_absolute() else (base / rel)
 
 
-def load_app_config(settings: Settings | None = None) -> PlatformConfig:
+def load_app_config(settings: Optional[Settings] = None) -> PlatformConfig:
     """Load app_config.yaml + referenced apps/agents/tools + .md prompts."""
     settings = settings or load_settings()
     cfg_path = _resolve(PLATFORM_ROOT, settings.config_path)

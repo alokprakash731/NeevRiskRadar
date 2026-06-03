@@ -1,17 +1,22 @@
 #!/usr/bin/env bash
 # One-command run for the Neev Risk Radar platform.
+# Works on Python 3.9.7+ (bank-laptop compatible).
 set -e
 cd "$(dirname "$0")"
 
+# Pick an interpreter: prefer an explicit PY override, else python3, else python.
+PY="${PY:-$(command -v python3 || command -v python)}"
+echo "→ using interpreter: $PY ($("$PY" --version 2>&1))"
+
 if [ ! -d ".venv" ]; then
-  echo "→ creating venv (python3.12)…"
-  python3.12 -m venv .venv || python3 -m venv .venv
+  echo "→ creating venv…"
+  "$PY" -m venv .venv
 fi
 
 source .venv/bin/activate
 echo "→ installing deps…"
-pip install -q --upgrade pip
-pip install -q -r requirements.txt
+python -m pip install -q --upgrade pip
+python -m pip install -q -r requirements.txt
 
 if [ ! -f ".env" ]; then
   cp .env.example .env

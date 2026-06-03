@@ -13,6 +13,15 @@ audit risk *before* an inspection raises it.
 
 ---
 
+## Requirements
+
+- **Python 3.9.7+** (works on the locked-down bank laptop — no upgrade needed).
+  Validated end-to-end on CPython 3.9. All pinned deps ship 3.9 wheels; no
+  compiler/Rust toolchain required.
+- The optional **MCP server** (`mcp_server.py`) needs Python ≥3.10 and is **not**
+  required for the demo — tools are served in-process by the Agent Builder
+  registry.
+
 ## Quick start (zero keys needed)
 
 ```bash
@@ -21,13 +30,17 @@ cd platform
 # open http://localhost:8000
 ```
 
-`run.sh` creates the venv, installs deps, copies `.env`, and serves the platform.
+`run.sh` auto-detects `python3` (override with `PY=/path/to/python ./run.sh`),
+creates the venv, installs deps, copies `.env`, and serves the platform.
 Without LiteLLM keys it runs in a **grounded mock mode** so the whole demo works
 offline. CLI alternatives:
 
 ```bash
 python main.py agents                 # list configured agents
 python main.py run "risk digest"      # run the app once from the CLI
+
+# Optional, Python >=3.10 only:
+pip install -r requirements-mcp.txt
 python mcp_server.py                  # serve the tools over MCP (SSE)
 ```
 
