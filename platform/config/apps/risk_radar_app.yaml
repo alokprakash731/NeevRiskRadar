@@ -1,0 +1,23 @@
+# RBI & Audit Risk Radar — Neev Application
+# A Router Flow detects the compliance intent and routes to a specialist agent,
+# exactly like the CQR / home-loan apps in the Neev demo.
+
+application:
+  name: risk_radar_app
+  description: >
+    Always-on compliance sentinel. Continuously connects RBI circulars, internal
+    policies/SOPs, complaints, incidents, SLA logs and audit observations to detect
+    and explain regulatory & audit risk before inspections.
+  model: gemini-2.5-flash
+
+  flow:
+    type: router
+    name: risk_intent_router
+    description: Detects the user's compliance intent and routes to the correct specialist agent.
+    routes:
+      - agent: Risk_Digest_Agent
+      - agent: Policy_Gap_Agent
+      - agent: SLA_Breach_Agent
+      - agent: Circular_Interpreter_Agent
+      - agent: Incident_Pattern_Agent
+      - agent: Knowledge_QA_Agent

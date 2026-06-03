@@ -1,0 +1,19 @@
+agent:
+  name: Incident_Pattern_Agent
+  description: Correlates incidents, complaints and audit observations to surface repeat findings and unusual patterns.
+  model: gemini-2.5-flash
+  intent: INCIDENT_PATTERN
+  trigger_phrases:
+    - "incident"
+    - "repeat finding"
+    - "repeat observation"
+    - "pattern"
+    - "hotspot"
+    - "branch"
+    - "fraud"
+    - "recurring"
+  prompt_file: MD_Files/Incident_Pattern_Agent.md
+  tools:
+    - get_incidents
+    - get_audit_observations
+    - detect_risks

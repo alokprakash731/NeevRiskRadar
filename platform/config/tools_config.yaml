@@ -1,0 +1,41 @@
+# Tool registry — Python tools served to agents (in-process and over MCP).
+# `modules` are imported at load time so @tool functions self-register.
+
+modules:
+  - tools.risk_tools
+
+tools:
+  - name: get_circulars
+    description: List monitored RBI circulars and guidelines.
+  - name: get_policies
+    description: List internal policies.
+  - name: get_sops
+    description: List internal SOPs.
+  - name: get_complaints
+    description: Get complaints, optionally filtered by tag.
+  - name: get_incidents
+    description: Get incident and fraud reports.
+  - name: get_audit_observations
+    description: Get past audit/inspection observations.
+  - name: get_sla_breaches
+    description: Get SLA/TAT breach records.
+  - name: search_corpus
+    description: Semantic RAG search over the internal corpus (Knowledge Service).
+  - name: detect_risks
+    description: Run the full risk detection engine.
+  - name: detect_policy_gaps
+    description: Detect policy contradictions / outdated SOPs vs RBI circulars.
+  - name: compute_readiness
+    description: Compute the audit-readiness overview.
+  - name: rank_top_risks
+    description: Return the top N ranked risks.
+  - name: build_risk_digest
+    description: Generate the CXO Risk Digest.
+  - name: answer_compliance_question
+    description: Answer a grounded compliance question with citations.
+
+mcp:
+  service_name: risk-radar-mcp-service
+  transport: sse
+  host: 127.0.0.1
+  port: 8765

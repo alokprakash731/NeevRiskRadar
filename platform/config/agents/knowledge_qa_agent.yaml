@@ -1,0 +1,17 @@
+agent:
+  name: Knowledge_QA_Agent
+  description: Answers general compliance questions grounded in the internal corpus with citations.
+  model: gemini-2.5-flash
+  intent: KNOWLEDGE_QA
+  trigger_phrases:
+    - "are we compliant"
+    - "explain"
+    - "what is"
+    - "how do we"
+    - "question"
+    - "tell me about"
+    - "compliance"
+  prompt_file: MD_Files/Knowledge_QA_Agent.md
+  tools:
+    - answer_compliance_question
+    - search_corpus

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "CMP-10231",
+    "type": "Complaint",
+    "title": "ATM debited but cash not dispensed — reversal pending 11 days",
+    "date": "2025-01-08",
+    "function": "Operations",
+    "branch": "Andheri East",
+    "status": "open",
+    "tags": ["atm", "failed-transaction", "reversal"],
+    "text": "Customer's account debited Rs.10,000 at ATM, cash not dispensed. Reversal still pending after 11 days. No compensation credited despite delay beyond T+5 days."
+  },
+  {
+    "id": "CMP-10288",
+    "type": "Complaint",
+    "title": "Penal interest compounded on overdue personal loan EMI",
+    "date": "2025-01-12",
+    "function": "Retail Lending",
+    "branch": "Karol Bagh",
+    "status": "open",
+    "tags": ["penal-interest", "loans"],
+    "text": "Borrower charged 2% per month penal interest compounded and added to principal on a personal loan. Customer alleges charges were never disclosed in the loan agreement."
+  },
+  {
+    "id": "CMP-10295",
+    "type": "Complaint",
+    "title": "Digital loan — funds routed via app wallet, no KFS shared",
+    "date": "2025-01-15",
+    "function": "Digital Lending",
+    "branch": "Digital",
+    "status": "open",
+    "tags": ["digital-lending", "kfs", "lsp"],
+    "text": "Customer took a digital loan; disbursal credited via partner app wallet and not bank account. No Key Facts Statement with APR was provided and no cooling-off option was available."
+  },
+  {
+    "id": "CMP-10301",
+    "type": "Complaint",
+    "title": "Recovery agent called at 8:45 PM repeatedly",
+    "date": "2025-01-16",
+    "function": "Collections",
+    "branch": "T Nagar",
+    "status": "open",
+    "tags": ["recovery", "calling-hours", "harassment"],
+    "text": "Borrower reports recovery agent calls after 7:00 PM, including at 8:45 PM, with threatening tone. Customer felt harassed."
+  },
+  {
+    "id": "CMP-10318",
+    "type": "Complaint",
+    "title": "Complaint unresolved beyond 30 days, no IO referral",
+    "date": "2025-01-18",
+    "function": "Customer Service",
+    "branch": "Salt Lake",
+    "status": "open",
+    "tags": ["complaints", "sla", "internal-ombudsman"],
+    "text": "Customer's dispute open for 38 days, partly rejected by branch without referral to the Internal Ombudsman before final communication."
+  },
+  {
+    "id": "CMP-10330",
+    "type": "Complaint",
+    "title": "Second locker break-in claim — agreement copy not provided",
+    "date": "2025-01-20",
+    "function": "Branch Banking",
+    "branch": "Andheri East",
+    "status": "open",
+    "tags": ["locker", "agreement"],
+    "text": "Locker holder claims contents missing and that a copy of the revised locker agreement was never provided at allotment."
+  },
+  {
+    "id": "CMP-10344",
+    "type": "Complaint",
+    "title": "Failed UPI debit not reversed — Andheri East",
+    "date": "2025-01-22",
+    "function": "Operations",
+    "branch": "Andheri East",
+    "status": "open",
+    "tags": ["atm", "failed-transaction", "upi"],
+    "text": "UPI payment failed but account debited Rs.3,200; reversal pending 8 days, no auto-compensation."
+  },
+  {
+    "id": "CMP-10355",
+    "type": "Complaint",
+    "title": "Recovery calls before 8 AM",
+    "date": "2025-01-24",
+    "function": "Collections",
+    "branch": "T Nagar",
+    "status": "open",
+    "tags": ["recovery", "calling-hours"],
+    "text": "Borrower receiving collection calls at 7:10 AM, before permitted hours."
+  }
+]

@@ -1,0 +1,13 @@
+# Python (platform)
+platform/.venv/
+**/__pycache__/
+*.pyc
+platform/.env
+*.log
+agent_builder.db
+
+# Node (dashboard-nextjs) — see dashboard-nextjs/.gitignore for the rest
+**/node_modules/
+**/.next/
+
+.DS_Store

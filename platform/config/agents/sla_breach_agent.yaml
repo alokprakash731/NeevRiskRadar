@@ -1,0 +1,18 @@
+agent:
+  name: SLA_Breach_Agent
+  description: Surfaces SLA/TAT breaches and links them to complaints and RBI timelines.
+  model: gemini-2.5-flash
+  intent: SLA_BREACH
+  trigger_phrases:
+    - "sla breach"
+    - "tat"
+    - "turn around time"
+    - "reversal"
+    - "failed transaction"
+    - "resolution time"
+    - "breaches"
+    - "pending"
+  prompt_file: MD_Files/SLA_Breach_Agent.md
+  tools:
+    - get_sla_breaches
+    - get_complaints

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "INC-5021",
+    "type": "Incident",
+    "title": "Phishing breach detected — reported to RBI after 9 hours",
+    "date": "2025-01-05",
+    "function": "Information Security",
+    "status": "closed",
+    "tags": ["cyber", "incident-reporting", "phishing"],
+    "text": "A phishing-led credential compromise affecting an internet banking module was detected at 02:00 and reported to the regulator at 11:00, ~9 hours after detection, exceeding the 6 hour expectation."
+  },
+  {
+    "id": "INC-5044",
+    "type": "Incident",
+    "title": "VAPT overdue on UPI switch (last test 13 months ago)",
+    "date": "2025-01-09",
+    "function": "Information Security",
+    "status": "open",
+    "tags": ["cyber", "vapt"],
+    "text": "Vulnerability assessment and penetration testing of the critical UPI switch was last performed 13 months ago; no test before the last two major releases."
+  },
+  {
+    "id": "INC-5077",
+    "type": "Incident",
+    "title": "DLG cover claimed at 8% of co-lending portfolio",
+    "date": "2025-01-14",
+    "function": "Digital Lending",
+    "status": "open",
+    "tags": ["co-lending", "dlg"],
+    "text": "A co-lending partner provided Default Loss Guarantee cover at 8% of outstanding portfolio, exceeding the 5% ceiling; provisioning appears understated against DLG."
+  },
+  {
+    "id": "INC-5090",
+    "type": "Incident",
+    "title": "Fraud classified without show-cause notice",
+    "date": "2025-01-17",
+    "function": "Risk",
+    "status": "open",
+    "tags": ["fraud", "natural-justice"],
+    "text": "An NPA borrower account was classified as fraud without issuing a show-cause notice or providing the mandated 21-day response window."
+  }
+]

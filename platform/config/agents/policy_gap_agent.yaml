@@ -1,0 +1,20 @@
+agent:
+  name: Policy_Gap_Agent
+  description: Detects contradictions and outdated SOPs between internal policy and RBI circulars.
+  model: gemini-2.5-flash
+  intent: POLICY_GAP
+  trigger_phrases:
+    - "policy gap"
+    - "policy contradiction"
+    - "outdated sop"
+    - "sop drift"
+    - "policy vs circular"
+    - "control gap"
+    - "penal interest"
+    - "digital lending"
+    - "kfs"
+    - "cooling off"
+  prompt_file: MD_Files/Policy_Gap_Agent.md
+  tools:
+    - detect_policy_gaps
+    - search_corpus

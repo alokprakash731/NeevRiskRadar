@@ -1,0 +1,17 @@
+agent:
+  name: Circular_Interpreter_Agent
+  description: Interprets RBI circulars and explains the obligations they impose.
+  model: gemini-2.5-flash
+  intent: CIRCULAR_INTERPRET
+  trigger_phrases:
+    - "rbi circular"
+    - "circular"
+    - "guideline"
+    - "master direction"
+    - "what does rbi require"
+    - "regulation"
+    - "interpret"
+  prompt_file: MD_Files/Circular_Interpreter_Agent.md
+  tools:
+    - get_circulars
+    - search_corpus

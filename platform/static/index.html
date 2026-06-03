@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neev Risk Radar — RBI & Audit Compliance Sentinel</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 7"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg>
+        </span>
+        <div>
+          <div class="t1">Neev Risk Radar</div>
+          <div class="t2">RBI &amp; Audit Sentinel</div>
+        </div>
+      </div>
+      <div class="glow"></div>
+      <nav class="nav" id="nav"></nav>
+      <div class="foot">
+        <div class="row" style="font-weight:600;color:var(--soft);margin-bottom:4px"><span class="dot"></span> Always-on monitoring</div>
+        Built on the Neev agentic platform · LiteLLM · MCP tools · RAG.
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="live">
+          <span class="dot"></span><span style="color:var(--soft);font-weight:600">Live</span>
+          <span id="modeInfo">· connecting…</span>
+        </div>
+        <div class="row">
+          <span class="muted" style="font-size:12px" id="platformInfo"></span>
+          <button class="btn" id="scanBtn">⟳ Run Risk Scan</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="section active" data-sec="overview" id="sec-overview"></section>
+        <section class="section" data-sec="findings" id="sec-findings"></section>
+        <section class="section" data-sec="digest" id="sec-digest"></section>
+        <section class="section" data-sec="chat" id="sec-chat"></section>
+        <section class="section" data-sec="sources" id="sec-sources"></section>
+        <section class="section" data-sec="flow" id="sec-flow"></section>
+        <section class="section" data-sec="arch" id="sec-arch"></section>
+      </div>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

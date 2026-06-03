@@ -1,0 +1,16 @@
+# Neev Agent Builder — platform config for the RBI & Audit Risk Radar
+# Mirrors the genai-platform-agent-sdk config-driven model.
+
+default_model: gemini-2.5-flash
+
+application: apps/risk_radar_app.yaml
+
+tools: tools_config.yaml
+
+agents:
+  - agents/risk_digest_agent.yaml
+  - agents/policy_gap_agent.yaml
+  - agents/sla_breach_agent.yaml
+  - agents/circular_interpreter_agent.yaml
+  - agents/incident_pattern_agent.yaml
+  - agents/knowledge_qa_agent.yaml

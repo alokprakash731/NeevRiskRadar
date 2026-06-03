@@ -1,0 +1,112 @@
+[
+  {
+    "id": "RBI-ATM-2024",
+    "type": "RBI Circular",
+    "title": "Harmonisation of Turn Around Time — Failed Transactions",
+    "refNo": "RBI/2024-25/DPSS.CO.PD/142",
+    "date": "2024-09-12",
+    "effectiveDate": "2024-10-01",
+    "function": "Operations",
+    "tags": ["atm", "failed-transaction", "tat", "compensation", "reversal"],
+    "text": "Failed ATM / card / UPI transactions where the customer account is debited but cash/credit is not received must be auto-reversed within T+5 calendar days. Failure to reverse within the prescribed timeline attracts compensation of Rs.100 per day of delay credited to the customer account suo moto. Banks must monitor pendency and report breaches."
+  },
+  {
+    "id": "RBI-PEN-2024",
+    "type": "RBI Circular",
+    "title": "Fair Lending Practice — Penal Charges in Loan Accounts",
+    "refNo": "RBI/2024-25/DOR.MCS.REC/118",
+    "date": "2024-04-01",
+    "effectiveDate": "2024-04-01",
+    "function": "Retail Lending",
+    "tags": ["penal-charges", "penal-interest", "loans", "fair-practice"],
+    "text": "Penalty for non-compliance with material terms shall be levied as 'penal charges' and not as 'penal interest'. There shall be no capitalisation of penal charges i.e. no further interest computed on such charges. Penal charges must be reasonable, non-discriminatory and disclosed in the Key Facts Statement and loan agreement."
+  },
+  {
+    "id": "RBI-DL-2024",
+    "type": "RBI Circular",
+    "title": "Guidelines on Digital Lending",
+    "refNo": "RBI/2024-25/DOR.STR.REC/089",
+    "date": "2024-05-08",
+    "effectiveDate": "2024-06-15",
+    "function": "Digital Lending",
+    "tags": ["digital-lending", "kfs", "lsp", "cooling-off", "data-privacy"],
+    "text": "All loan disbursals and repayments must be executed directly between the borrower's and the regulated entity's bank accounts without pass-through of Loan Service Providers. A standardised Key Facts Statement (KFS) disclosing the all-inclusive Annual Percentage Rate must be provided. A cooling-off / look-up period must be offered to exit the loan by paying principal and proportionate APR without penalty. Borrower data collection must be need-based and consent-driven."
+  },
+  {
+    "id": "RBI-KYC-2024",
+    "type": "RBI Circular",
+    "title": "Amendment to Master Direction — Know Your Customer (KYC)",
+    "refNo": "RBI/2024-25/DOR.AML.REC/061",
+    "date": "2024-07-20",
+    "effectiveDate": "2024-08-01",
+    "function": "Compliance",
+    "tags": ["kyc", "periodic-update", "aml", "risk-categorisation"],
+    "text": "Periodic updation of KYC shall be carried out at least once every two years for high risk customers, once in eight years for medium risk and once in ten years for low risk customers from the date of opening of account / last KYC updation. Customer Due Diligence must be completed before account operation. Risk categorisation must be reviewed at least once every six months."
+  },
+  {
+    "id": "RBI-CMS-2024",
+    "type": "RBI Circular",
+    "title": "Strengthening of Grievance Redressal Mechanism",
+    "refNo": "RBI/2024-25/CEPD.CO.PRD/074",
+    "date": "2024-06-02",
+    "effectiveDate": "2024-07-01",
+    "function": "Customer Service",
+    "tags": ["complaints", "grievance", "sla", "internal-ombudsman", "rgrs"],
+    "text": "Banks shall resolve customer complaints within 30 days of receipt. Complaints not resolved within the prescribed timeline or rejected wholly/partly must be escalated to the Internal Ombudsman before communicating final decision. Root cause analysis of repeat complaint categories must be placed before the Customer Service Committee of the Board quarterly."
+  },
+  {
+    "id": "RBI-CYB-2024",
+    "type": "RBI Circular",
+    "title": "Master Direction on Cyber Resilience & Digital Payment Security",
+    "refNo": "RBI/2024-25/DoS.CO.CSITE/103",
+    "date": "2024-08-30",
+    "effectiveDate": "2024-11-01",
+    "function": "Information Security",
+    "tags": ["cyber", "incident-reporting", "vapt", "mfa", "soc"],
+    "text": "Material cyber incidents must be reported to RBI within 6 hours of detection. Multi-factor authentication is mandatory for all customer-facing digital channels. Vulnerability Assessment and Penetration Testing of critical systems must be conducted at least once every six months and before major releases. A 24x7 Security Operations Centre must monitor and log access to critical systems."
+  },
+  {
+    "id": "RBI-LOCK-2023",
+    "type": "RBI Circular",
+    "title": "Revised Guidelines on Safe Deposit Locker Facility",
+    "refNo": "RBI/2023-24/DOR.LEG.REC/021",
+    "date": "2023-08-18",
+    "effectiveDate": "2023-09-01",
+    "function": "Branch Banking",
+    "tags": ["locker", "agreement", "liability", "nomination"],
+    "text": "Banks must execute revised locker agreements with all existing locker holders on stamped paper. Bank liability for loss of locker contents due to negligence is capped at 100 times the annual locker rent. A copy of the locker agreement must be provided to the customer and CCTV footage retained for 180 days."
+  },
+  {
+    "id": "RBI-FRAUD-2024",
+    "type": "RBI Circular",
+    "title": "Master Directions on Fraud Risk Management",
+    "refNo": "RBI/2024-25/DOS.CO.FMG/090",
+    "date": "2024-07-15",
+    "effectiveDate": "2024-09-01",
+    "function": "Risk",
+    "tags": ["fraud", "eofr", "reporting", "natural-justice"],
+    "text": "Early Warning Signals must trigger a Red Flagging of Accounts. Borrowers must be given a reasoned show-cause notice and at least 21 days to respond before classifying an account as fraud, in line with principles of natural justice. Frauds of Rs.1 crore and above must be reported to RBI and the board within prescribed timelines."
+  },
+  {
+    "id": "RBI-COL-2024",
+    "type": "RBI Circular",
+    "title": "Co-Lending Arrangements — Default Loss Guarantee",
+    "refNo": "RBI/2024-25/DOR.STR.REC/099",
+    "date": "2024-06-25",
+    "effectiveDate": "2024-08-01",
+    "function": "Digital Lending",
+    "tags": ["co-lending", "dlg", "fldg", "partnership"],
+    "text": "Default Loss Guarantee cover from a Loan Service Provider shall not exceed 5 percent of the outstanding loan portfolio. The regulated entity must recognise NPA in its books irrespective of any DLG cover and shall not use DLG to evade provisioning norms."
+  },
+  {
+    "id": "RBI-REC-2023",
+    "type": "RBI Circular",
+    "title": "Fair Practices Code — Engagement of Recovery Agents",
+    "refNo": "RBI/2023-24/DOR.MCS.REC/044",
+    "date": "2023-10-10",
+    "effectiveDate": "2023-11-01",
+    "function": "Collections",
+    "tags": ["recovery", "agents", "calling-hours", "harassment"],
+    "text": "Recovery agents shall not contact borrowers before 8:00 AM or after 7:00 PM. Banks remain responsible for the conduct of agents. All recovery calls must be recorded and a grievance mechanism provided. Use of intimidation or harassment is strictly prohibited."
+  }
+]

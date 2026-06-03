@@ -1,0 +1,23 @@
+[project]
+name = "neev-risk-radar"
+version = "0.1.0"
+description = "RBI & Audit Risk Radar — an always-on compliance sentinel built on the Neev agentic platform pattern."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.136",
+    "uvicorn[standard]>=0.48",
+    "PyYAML>=6.0",
+    "httpx>=0.28",
+    "python-dotenv>=1.2",
+    "Jinja2>=3.1",
+    "python-multipart>=0.0.30",
+    "mcp>=1.27",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["agent_builder"]
+package-dir = { "agent_builder" = "src/agent_builder" }

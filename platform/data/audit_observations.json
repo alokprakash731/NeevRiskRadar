@@ -1,0 +1,54 @@
+[
+  {
+    "id": "AUD-2024-Q2-07",
+    "type": "Audit Observation",
+    "title": "Repeat: Delayed failed-transaction reversals beyond TAT",
+    "date": "2024-06-30",
+    "function": "Operations",
+    "branch": "Andheri East",
+    "status": "closed",
+    "tags": ["atm", "failed-transaction", "tat", "repeat"],
+    "text": "Inspection observed failed-transaction reversals exceeding prescribed TAT and no suo-moto compensation. Similar observation raised in the prior cycle. Management assured automated monitoring would be implemented."
+  },
+  {
+    "id": "AUD-2024-Q4-07",
+    "type": "Audit Observation",
+    "title": "Repeat: Failed-transaction reversal TAT still breached",
+    "date": "2024-12-28",
+    "function": "Operations",
+    "branch": "Andheri East",
+    "status": "open",
+    "tags": ["atm", "failed-transaction", "tat", "repeat"],
+    "text": "Despite prior assurance, failed-transaction reversal TAT breaches persist and auto-compensation is not credited. Third consecutive cycle with this finding."
+  },
+  {
+    "id": "AUD-2024-Q3-12",
+    "type": "Audit Observation",
+    "title": "KFS not generated in digital lending journey",
+    "date": "2024-09-15",
+    "function": "Digital Lending",
+    "status": "open",
+    "tags": ["digital-lending", "kfs"],
+    "text": "Sample of digital loans showed no standardised Key Facts Statement and disbursal via LSP pooled accounts. Control gap against digital lending guidelines."
+  },
+  {
+    "id": "AUD-2024-Q3-19",
+    "type": "Audit Observation",
+    "title": "Penal interest capitalisation in loan accounts",
+    "date": "2024-09-20",
+    "function": "Retail Lending",
+    "status": "open",
+    "tags": ["penal-interest", "loans", "repeat"],
+    "text": "Penal charges levied as penal interest and compounded into principal, contrary to fair lending norms. Observation repeated from previous half-year."
+  },
+  {
+    "id": "AUD-2024-Q4-03",
+    "type": "Audit Observation",
+    "title": "Cyber incident reporting timeline exceeded",
+    "date": "2024-12-10",
+    "function": "Information Security",
+    "status": "open",
+    "tags": ["cyber", "incident-reporting"],
+    "text": "Two incidents reported to the regulator beyond the 6 hour window. Incident response SOP still references a 24 hour reporting timeline."
+  }
+]

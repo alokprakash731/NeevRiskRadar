@@ -1,0 +1,72 @@
+[
+  {
+    "id": "SOP-ATM-REV",
+    "type": "SOP",
+    "title": "SOP — Failed ATM / Card Transaction Reversal",
+    "refNo": "SOP/OPS/ATM/v2.0",
+    "date": "2023-05-15",
+    "function": "Operations",
+    "tags": ["atm", "failed-transaction", "reversal", "tat"],
+    "text": "On receipt of a failed transaction dispute, the operations team raises a chargeback and reverses the amount within 7 working days. Compensation is processed only on explicit customer request through the branch. There is no automated pendency monitoring; cases are tracked on a shared spreadsheet."
+  },
+  {
+    "id": "SOP-KYC-PER",
+    "type": "SOP",
+    "title": "SOP — Periodic KYC Updation",
+    "refNo": "SOP/CMP/KYC/v3.4",
+    "date": "2024-08-25",
+    "function": "Compliance",
+    "tags": ["kyc", "periodic-update"],
+    "text": "Branches generate due-for-update lists monthly. High risk customers are updated every 2 years, medium every 8 years, low every 10 years. Risk categorisation is reviewed every six months and re-tagged in the CBS."
+  },
+  {
+    "id": "SOP-COMPLAINT",
+    "type": "SOP",
+    "title": "SOP — Complaint Handling & Escalation",
+    "refNo": "SOP/CS/CMP/v4.0",
+    "date": "2024-07-22",
+    "function": "Customer Service",
+    "tags": ["complaints", "sla", "escalation"],
+    "text": "Complaints logged in CRM are auto-assigned with a 30 day SLA timer. Aging complaints at day 20 are escalated to the nodal officer. Rejected complaints are routed to the Internal Ombudsman before closure."
+  },
+  {
+    "id": "SOP-DL-ONBOARD",
+    "type": "SOP",
+    "title": "SOP — Digital Loan Onboarding",
+    "refNo": "SOP/DL/ONB/v1.2",
+    "date": "2024-03-11",
+    "function": "Digital Lending",
+    "tags": ["digital-lending", "onboarding"],
+    "text": "Customer applies via the partner app. Disbursal is routed through the Loan Service Provider's pooled nodal account for faster settlement. Sanction letter is shared on email. No standardised Key Facts Statement is generated and no cooling-off period is configured in the journey."
+  },
+  {
+    "id": "SOP-CYB-IR",
+    "type": "SOP",
+    "title": "SOP — Cyber Incident Response",
+    "refNo": "SOP/IS/IR/v2.1",
+    "date": "2024-02-14",
+    "function": "Information Security",
+    "tags": ["cyber", "incident-reporting"],
+    "text": "On detection of a security incident, the SOC raises a ticket and the CISO office assesses materiality. Confirmed material incidents are reported to the regulator within 24 hours. Post-incident review is documented within 7 days."
+  },
+  {
+    "id": "SOP-LOCKER",
+    "type": "SOP",
+    "title": "SOP — Locker Allotment & Agreement",
+    "refNo": "SOP/BB/LOCK/v1.5",
+    "date": "2024-01-31",
+    "function": "Branch Banking",
+    "tags": ["locker", "agreement"],
+    "text": "Locker allotment captures nomination and executes the revised agreement on stamped paper. A signed copy is handed to the customer. CCTV in locker areas is retained for 90 days per current storage capacity."
+  },
+  {
+    "id": "SOP-FRAUD-RFA",
+    "type": "SOP",
+    "title": "SOP — Red Flagging & Fraud Classification",
+    "refNo": "SOP/RISK/RFA/v1.0",
+    "date": "2024-09-05",
+    "function": "Risk",
+    "tags": ["fraud", "rfa", "natural-justice"],
+    "text": "Early Warning Signals trigger Red Flagging of the account. A show-cause notice giving 21 days to respond is issued to the borrower before fraud classification. Frauds above Rs.1 crore are reported to RBI and the board within timelines."
+  }
+]

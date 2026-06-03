@@ -1,0 +1,19 @@
+agent:
+  name: Risk_Digest_Agent
+  description: Produces the CXO Risk Digest, readiness score and top emerging risks.
+  model: gemini-2.5-flash
+  intent: RISK_DIGEST
+  trigger_phrases:
+    - "risk digest"
+    - "executive summary"
+    - "readiness score"
+    - "top risks"
+    - "top 10 risks"
+    - "audit questions"
+    - "dashboard"
+    - "summary"
+  prompt_file: MD_Files/Risk_Digest_Agent.md
+  tools:
+    - build_risk_digest
+    - compute_readiness
+    - rank_top_risks
